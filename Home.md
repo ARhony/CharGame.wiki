@@ -22,3 +22,8 @@ Le jeu se joue sur PC et a la manette en écran scindé a 4 joueurs, il est réa
 ## Deadlines
 A DÉTERMINER
 
+## Equipe
+Thibaut “Teby” Baque
+Johann “Leetchi” Fabries
+Anthony “Rhony” Ramon
+Thomas “Bombthaï” Tournafol.
